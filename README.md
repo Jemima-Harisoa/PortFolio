@@ -46,8 +46,6 @@ Objectif : comprendre les performances commerciales et proposer des recommandati
 
 Trouver un **stage en data / reporting / analyse ou gestion de bases de données** pour continuer à apprendre en situation réelle.
 
-Disponible pour stage à partir de : Mai 2026
-
 ---
 
 ##  Contact
